@@ -9,17 +9,17 @@ passport.use(new GoogleStrategy ({
   },
   async (accessToken, refreshToken, profile, done) => {
     try {
-      let user = await User.findOne({ googleId: profile.id });
+      let user = await User.findOne({ googleI Id: profile.id });
       if (user) return done(null, user);
 
       user = await User.create({
         name: profile.displayName,
         email: profile.emails[0].value,
-        googleId: profile.id,
+        googleId: profile.id  ,
         role: 'student' // Default role for google signup
       });
       done(null, user);
-    } catch (err) {
+    } catch (err ) {
       done(err, null);
     }
   }
