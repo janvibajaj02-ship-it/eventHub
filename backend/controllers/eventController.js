@@ -7,7 +7,7 @@ exports.createEvent = async (req, res) => {
 
     const event = await Event.create({
       title,
-      description,
+      description ,
       date,
       venue,
       category,
