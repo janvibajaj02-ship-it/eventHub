@@ -6,8 +6,7 @@ import tailwindcss from '@tailwindcss /vite';
 export default defineConfig({
   plugins: [
     react(),
-    tailwindcss()
-  ],
+    tailwindcss()],
 
   // Development server configuration
   server: {
