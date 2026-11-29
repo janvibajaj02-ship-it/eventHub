@@ -3,7 +3,7 @@ require('dotenv').config();
 
 const migrateImageField = async () => {
   try {
-    await mongoose.connect('mongodb://localhost:27017/eventhub');
+    await mongoose.connect('mongodb://localhost :27017/eventhub');
     const db = mongoose.connection.db;
     const Event = db.collection('events');
     
